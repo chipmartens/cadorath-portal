@@ -1,4 +1,17 @@
 /* Cadorath Home concept: jump box, directory filters, profile. Data comes from data.js (window.CAD). */
+/* Phone menu: the links work without JS (:target); with JS it toggles .is-open so Escape closes it and focus moves in and back out. */
+(function () {
+  const side = document.getElementById("sidebar"), opener = document.querySelector("[data-sheet-open]");
+  if (!side || !opener) return;
+  const first = () => side.querySelector(".nav-item[aria-current]") || side.querySelector(".nav-item");
+  const open = () => { side.classList.add("is-open"); opener.setAttribute("aria-expanded", "true"); first().focus(); };
+  const close = () => { if (!side.classList.contains("is-open")) return; side.classList.remove("is-open"); opener.setAttribute("aria-expanded", "false"); opener.focus(); };
+  opener.setAttribute("aria-expanded", "false"); opener.setAttribute("aria-controls", "sidebar");
+  opener.addEventListener("click", ev => { ev.preventDefault(); open(); });
+  document.querySelectorAll("[data-sheet-close]").forEach(a => a.addEventListener("click", ev => { ev.preventDefault(); close(); }));
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape") close(); });
+})();
+
 (function () {
   const CAD = window.CAD;
   if (!CAD) return;

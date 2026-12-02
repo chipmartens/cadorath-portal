@@ -8,7 +8,7 @@ Facts come from Cadorath's public site, releases and press coverage, gathered Oc
 
 - Logo: Cadorath's own logo file (crescent mark and wordmark), unchanged.
 - Colours: logo navy #032441, olive #535F3D and sky #749AB1 from the same file; footer green #1F5A3A from the live site.
-- Type: Manrope (SIL Open Font License), self-hosted.
+- Type: IBM Plex Sans and IBM Plex Mono (SIL Open Font License), self-hosted, matching mode40 Home.
 - Values "Try it, share it, care about it, own it": Cadorath's site and email signatures. Used only as shout-out tags.
 
 ## Real people (name and title only)
