@@ -11,19 +11,30 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="topnav">
-  <div class="topnav-in">
+<div class="shell">
+<header class="topbar">
+  <a class="icon-btn" href="#sidebar" data-sheet-open aria-label="Open menu"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></a>
+  <a class="brand" href="../index.html" aria-label="Cadorath Home, Today"><img class="logo" src="../static/cadorath-logo.svg" width="62" height="44" alt="Cadorath"><span>Home</span></a>
+  <span class="topbar-gap" aria-hidden="true"></span>
+</header>
+<nav class="sidebar" id="sidebar" aria-label="Main">
+  <div class="sidebar-top">
     <a class="brand" href="../index.html" aria-label="Cadorath Home, Today"><img class="logo" src="../static/cadorath-logo.svg" width="62" height="44" alt="Cadorath"><span>Home</span></a>
-    <nav class="nav-list" aria-label="Sections"><a class="nav-item" href="../index.html">Today</a><a class="nav-item" href="../people.html">People</a><a class="nav-item" href="../locations.html" aria-current="page">Locations</a><a class="nav-item" href="../news.html">News</a><a class="nav-item" href="../calendar.html">Calendar</a></nav>
-    <div class="jump" role="search">
-      <label class="jump-field"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="sr">Jump to a person, department or location</span>
-        <input id="jump" type="search" placeholder="Find a person or place" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="jump-list" aria-autocomplete="list">
-        <span class="kbd" aria-hidden="true">/</span></label>
-      <div class="jump-list" id="jump-list" role="listbox" hidden></div>
-    </div>
+    <a class="icon-btn sheet-close" href="#" data-sheet-close aria-label="Close menu"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></a>
+  </div>
+  <div class="jump" role="search">
+    <label class="jump-field"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="sr">Jump to a person, department or location</span>
+      <input id="jump" type="search" placeholder="Search or jump to" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="jump-list" aria-autocomplete="list">
+      <span class="kbd" aria-hidden="true">/</span></label>
+    <div class="jump-list" id="jump-list" role="listbox" hidden></div>
+  </div>
+  <ul class="nav-list"><li><a class="nav-item" href="../index.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><span>Today</span></a></li><li><a class="nav-item" href="../people.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>People</span></a></li><li><a class="nav-item" href="../locations.html" aria-current="page"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Locations</span></a></li><li><a class="nav-item" href="../news.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 22h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg><span>News</span></a></li><li><a class="nav-item" href="../calendar.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>Calendar</span></a></li></ul>
+  <div class="sidebar-foot">
     <a class="account" href="../profile.html?id=67"><span class="portrait portrait-sm" aria-hidden="true">SS</span><span class="account-name"><b>Simone Sparrowhill</b><span>Production planner</span></span></a>
   </div>
-</header>
+</nav>
+<a class="scrim" href="#" data-sheet-close tabindex="-1" aria-hidden="true"></a>
+<div class="content">
 <main class="main" id="main">
 <a class="back" href="../locations.html"><svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.57" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg>Locations</a>
 <header class="page-head"><div class="page-head-text"><h1 class="page-title">Bettendorf, Iowa</h1><p class=page-sub>Auger flighting<span class="sep"></span>19 people</p></div></header>
@@ -38,6 +49,8 @@
 </aside></div>
 </main>
 <footer class="foot"><p>Concept by mode40. Sample data; only people named from public sources are real (name and title only). Everyone else is fictional. <a href="../SOURCES.md">Sources</a></p></footer>
+</div>
+</div>
 <script src="../data.js"></script>
 <script src="../static/app.js"></script>
 </body>

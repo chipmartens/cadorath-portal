@@ -72,7 +72,3 @@ Title notes:
 - Every other person, name, birthday, work anniversary, new hire, shout-out, shift, crew size, headcount by location, internal event, attendee list and location notice is generated and fictional.
 - Sample surnames are made-up compound place words (Fieldstone, Prairiewind) so nobody mistakes them for real staff.
 - Portraits are initials only. No photos of anyone are used.
-
-## Public copy
-Live (noindex, unlisted): https://cmartens.ca/projects/cadorath-portal/ (server folder cmartens.ca/archive/projects/cadorath-portal/, the site redirects /projects/ there). Published 2026-12-02 at Chip's ask ("Upload it to my site as well for them to view and click through"), after eval-critic PASS round 2 (f3725275a).
-To republish: rsync this folder minus qa/ and build.py to cmartens-deploy:cmartens.ca/archive/projects/cadorath-portal/.
