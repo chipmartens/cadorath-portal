@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Profile · Cadorath Home</title>
+<link rel="preload" href="static/fonts/Manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="static/home.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topnav">
+  <div class="topnav-in">
+    <a class="brand" href="index.html" aria-label="Cadorath Home, Today"><img class="logo" src="static/cadorath-logo.svg" width="62" height="44" alt="Cadorath"><span>Home</span></a>
+    <nav class="nav-list" aria-label="Sections"><a class="nav-item" href="index.html">Today</a><a class="nav-item" href="people.html" aria-current="page">People</a><a class="nav-item" href="locations.html">Locations</a><a class="nav-item" href="news.html">News</a><a class="nav-item" href="calendar.html">Calendar</a></nav>
+    <div class="jump" role="search">
+      <label class="jump-field"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="sr">Jump to a person, department or location</span>
+        <input id="jump" type="search" placeholder="Find a person or place" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="jump-list" aria-autocomplete="list">
+        <span class="kbd" aria-hidden="true">/</span></label>
+      <div class="jump-list" id="jump-list" role="listbox" hidden></div>
+    </div>
+    <a class="account" href="profile.html?id=67"><span class="portrait portrait-sm" aria-hidden="true">SS</span><span class="account-name"><b>Simone Sparrowhill</b><span>Production planner</span></span></a>
+  </div>
+</header>
+<main class="main" id="main">
+<div id="profile"><div class="empty"><p>Loading profile.</p></div></div>
+<noscript><p>Profiles need JavaScript. Use the directory instead.</p></noscript>
+</main>
+<footer class="foot"><p>Concept by mode40. Sample data; only people named from public sources are real (name and title only). Everyone else is fictional. <a href="SOURCES.md">Sources</a></p></footer>
+<script src="data.js"></script>
+<script src="static/app.js"></script>
+</body>
+</html>
